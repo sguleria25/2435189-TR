@@ -12,7 +12,7 @@
 | Section| CSE-E2 |
 | Training | Four Weeks Training |
 | Organization | Guru Nanak Dev Engineering College |
-| Duration | 30-06-2026 to 25-07-2026 |
+| Duration | 30-06-2026 to 27-07-2026 |
 
 ---
 ## Introduction
